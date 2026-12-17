@@ -14,7 +14,7 @@
   --border: rgba(11, 11, 11, 0.1);
 }
 @media (prefers-color-scheme: dark) {
-  .viz-root {
+  :root:where(:not([data-theme="light"])) .viz-root {
     color-scheme: dark;
     --page: #0b0b0b;
     --surface-1: #191919;
@@ -29,12 +29,28 @@
     --series-3: #00a888;
     --border: rgba(255, 255, 255, 0.1);
   }
+  :root:where(:not([data-theme="light"])) body { background: #0b0b0b; }
 }
+:root[data-theme="dark"] .viz-root {
+    color-scheme: dark;
+    --page: #0b0b0b;
+    --surface-1: #191919;
+    --text-primary: #efefef;
+    --text-secondary: #9c9c9c;
+    --grid: #303030;
+    --axis: #474747;
+    --muted: #4a4a4a;
+    --accent: #eb6263;
+    --series-1: #338ced;
+    --series-2: #e76624;
+    --series-3: #00a888;
+    --border: rgba(255, 255, 255, 0.1);
+}
+:root[data-theme="dark"] body { background: #0b0b0b; }
 
 * { box-sizing: border-box; }
 html, body { margin: 0; }
 body { background: #f9f9f9; }
-@media (prefers-color-scheme: dark) { body { background: #0b0b0b; } }
 
 .viz-root {
   font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
