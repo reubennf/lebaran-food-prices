@@ -1,0 +1,584 @@
+{
+  "data": {
+    "rows": 2047830,
+    "first_date": "2018-01-01",
+    "last_date": "2026-11-30",
+    "provinces": 34,
+    "lebarans": [
+      "2018-06-15",
+      "2019-06-05",
+      "2020-05-24",
+      "2021-05-13",
+      "2022-05-02",
+      "2023-04-22",
+      "2024-04-10",
+      "2025-03-31",
+      "2026-03-21"
+    ]
+  },
+  "spikes": [
+    {
+      "food": "Chicken",
+      "uplift_mean": 0.0745,
+      "uplift_median": 0.0833,
+      "years_up_5pct": 6,
+      "years": 9,
+      "placebo_mean": 0.0041,
+      "placebo_p10": -0.0795,
+      "placebo_p90": 0.0965,
+      "excess": 0.0704,
+      "chance_low": -0.0317,
+      "chance_high": 0.0411,
+      "p_value": 0.0008,
+      "after_mean": 0.0613,
+      "worst_year": 2020,
+      "worst_year_uplift": 0.161
+    },
+    {
+      "food": "Shallots",
+      "uplift_mean": 0.051,
+      "uplift_median": 0.012,
+      "years_up_5pct": 3,
+      "years": 9,
+      "placebo_mean": -0.0238,
+      "placebo_p10": -0.2506,
+      "placebo_p90": 0.2601,
+      "excess": 0.0748,
+      "chance_low": -0.1224,
+      "chance_high": 0.0821,
+      "p_value": 0.1236,
+      "after_mean": 0.1027,
+      "worst_year": 2020,
+      "worst_year_uplift": 0.3656
+    },
+    {
+      "food": "Eggs",
+      "uplift_mean": 0.0421,
+      "uplift_median": 0.0471,
+      "years_up_5pct": 4,
+      "years": 9,
+      "placebo_mean": 0.0034,
+      "placebo_p10": -0.0683,
+      "placebo_p90": 0.0952,
+      "excess": 0.0387,
+      "chance_low": -0.0282,
+      "chance_high": 0.0397,
+      "p_value": 0.0396,
+      "after_mean": 0.0498,
+      "worst_year": 2022,
+      "worst_year_uplift": 0.1313
+    },
+    {
+      "food": "Beef",
+      "uplift_mean": 0.0389,
+      "uplift_median": 0.0382,
+      "years_up_5pct": 2,
+      "years": 9,
+      "placebo_mean": 0.0008,
+      "placebo_p10": -0.0034,
+      "placebo_p90": 0.0079,
+      "excess": 0.0381,
+      "chance_low": -0.0029,
+      "chance_high": 0.0041,
+      "p_value": 0.0,
+      "after_mean": 0.0216,
+      "worst_year": 2021,
+      "worst_year_uplift": 0.0681
+    },
+    {
+      "food": "Cooking oil (bulk)",
+      "uplift_mean": 0.0333,
+      "uplift_median": 0.0078,
+      "years_up_5pct": 1,
+      "years": 9,
+      "placebo_mean": 0.0128,
+      "placebo_p10": -0.0161,
+      "placebo_p90": 0.0643,
+      "excess": 0.0204,
+      "chance_low": -0.0104,
+      "chance_high": 0.0347,
+      "p_value": 0.0635,
+      "after_mean": 0.0254,
+      "worst_year": 2022,
+      "worst_year_uplift": 0.2094
+    },
+    {
+      "food": "Sugar",
+      "uplift_mean": 0.0125,
+      "uplift_median": 0.0113,
+      "years_up_5pct": 1,
+      "years": 9,
+      "placebo_mean": 0.0039,
+      "placebo_p10": -0.0189,
+      "placebo_p90": 0.0305,
+      "excess": 0.0087,
+      "chance_low": -0.0083,
+      "chance_high": 0.0195,
+      "p_value": 0.1548,
+      "after_mean": 0.0099,
+      "worst_year": 2019,
+      "worst_year_uplift": 0.0809
+    },
+    {
+      "food": "Rice (medium)",
+      "uplift_mean": 0.0073,
+      "uplift_median": 0.0019,
+      "years_up_5pct": 0,
+      "years": 9,
+      "placebo_mean": 0.0073,
+      "placebo_p10": -0.0045,
+      "placebo_p90": 0.0246,
+      "excess": 0.0,
+      "chance_low": 0.0007,
+      "chance_high": 0.0153,
+      "p_value": 0.4589,
+      "after_mean": 0.0047,
+      "worst_year": 2024,
+      "worst_year_uplift": 0.0312
+    },
+    {
+      "food": "Red chili",
+      "uplift_mean": -0.0058,
+      "uplift_median": -0.0768,
+      "years_up_5pct": 3,
+      "years": 9,
+      "placebo_mean": 0.001,
+      "placebo_p10": -0.2392,
+      "placebo_p90": 0.4041,
+      "excess": -0.0068,
+      "chance_low": -0.1149,
+      "chance_high": 0.1398,
+      "p_value": 0.5379,
+      "after_mean": -0.0344,
+      "worst_year": 2019,
+      "worst_year_uplift": 0.3827
+    },
+    {
+      "food": "Garlic",
+      "uplift_mean": -0.0195,
+      "uplift_median": 0.0243,
+      "years_up_5pct": 4,
+      "years": 9,
+      "placebo_mean": -0.0017,
+      "placebo_p10": -0.0692,
+      "placebo_p90": 0.0757,
+      "excess": -0.0179,
+      "chance_low": -0.0328,
+      "chance_high": 0.0428,
+      "p_value": 0.7872,
+      "after_mean": -0.0238,
+      "worst_year": 2024,
+      "worst_year_uplift": 0.0831
+    },
+    {
+      "food": "Bird's eye chili",
+      "uplift_mean": -0.0721,
+      "uplift_median": -0.1026,
+      "years_up_5pct": 3,
+      "years": 9,
+      "placebo_mean": 0.0219,
+      "placebo_p10": -0.285,
+      "placebo_p90": 0.6102,
+      "excess": -0.0939,
+      "chance_low": -0.1294,
+      "chance_high": 0.2132,
+      "p_value": 0.8268,
+      "after_mean": -0.1023,
+      "worst_year": 2026,
+      "worst_year_uplift": 0.55
+    }
+  ],
+  "yearly_uplift": {
+    "Beef": {
+      "2018": 0.0382,
+      "2019": 0.0394,
+      "2020": 0.0338,
+      "2021": 0.0681,
+      "2022": 0.0623,
+      "2023": 0.019,
+      "2024": 0.0186,
+      "2025": 0.0292,
+      "2026": 0.0424
+    },
+    "Bird's eye chili": {
+      "2018": 0.0487,
+      "2019": 0.0829,
+      "2020": -0.3021,
+      "2021": -0.2903,
+      "2022": -0.3324,
+      "2023": -0.2932,
+      "2024": -0.1026,
+      "2025": 0.3814,
+      "2026": 0.55
+    },
+    "Chicken": {
+      "2018": 0.0956,
+      "2019": 0.0932,
+      "2020": 0.161,
+      "2021": 0.0833,
+      "2022": 0.1029,
+      "2023": 0.041,
+      "2024": 0.0352,
+      "2025": 0.0079,
+      "2026": 0.0582
+    },
+    "Cooking oil (bulk)": {
+      "2018": -0.0029,
+      "2019": 0.0078,
+      "2020": -0.0107,
+      "2021": 0.0273,
+      "2022": 0.2094,
+      "2023": 0.0063,
+      "2024": 0.0337,
+      "2025": 0.0078,
+      "2026": 0.0367
+    },
+    "Eggs": {
+      "2018": 0.0618,
+      "2019": 0.0454,
+      "2020": -0.072,
+      "2021": 0.036,
+      "2022": 0.1313,
+      "2023": 0.0471,
+      "2024": 0.0746,
+      "2025": 0.0097,
+      "2026": 0.0568
+    },
+    "Garlic": {
+      "2018": -0.1649,
+      "2019": 0.007,
+      "2020": -0.2397,
+      "2021": 0.0243,
+      "2022": 0.0539,
+      "2023": 0.0706,
+      "2024": 0.0831,
+      "2025": 0.0531,
+      "2026": -0.0064
+    },
+    "Red chili": {
+      "2018": 0.0468,
+      "2019": 0.3827,
+      "2020": -0.1248,
+      "2021": -0.1607,
+      "2022": -0.138,
+      "2023": -0.0768,
+      "2024": -0.2076,
+      "2025": 0.0746,
+      "2026": 0.3171
+    },
+    "Rice (medium)": {
+      "2018": -0.0041,
+      "2019": -0.0056,
+      "2020": 0.0254,
+      "2021": -0.0021,
+      "2022": -0.0014,
+      "2023": 0.016,
+      "2024": 0.0312,
+      "2025": 0.0019,
+      "2026": 0.0052
+    },
+    "Shallots": {
+      "2018": -0.0466,
+      "2019": -0.085,
+      "2020": 0.3656,
+      "2021": -0.0505,
+      "2022": 0.0387,
+      "2023": -0.0529,
+      "2024": 0.1131,
+      "2025": 0.248,
+      "2026": 0.012
+    },
+    "Sugar": {
+      "2018": -0.0026,
+      "2019": 0.0809,
+      "2020": -0.0677,
+      "2021": 0.0024,
+      "2022": 0.0471,
+      "2023": 0.0032,
+      "2024": 0.0217,
+      "2025": 0.0113,
+      "2026": 0.0228
+    }
+  },
+  "chain": [
+    {
+      "food": "Beef",
+      "years": 9,
+      "retail_base": 129957.4074,
+      "d_retail": 5036.2434,
+      "d_wholesale": 2307.5132,
+      "d_producer": 2388.7831,
+      "margin_base": 13231.1111,
+      "margin_last": 15878.5714,
+      "farmer_share": 0.4743,
+      "wholesaler_share": -0.0161,
+      "retailer_share": 0.5418,
+      "margin_change": 0.2001
+    },
+    {
+      "food": "Bird's eye chili",
+      "years": 9,
+      "retail_base": 61790.0,
+      "d_retail": -3297.1429,
+      "d_wholesale": -4173.3333,
+      "d_producer": 1215.8201,
+      "margin_base": 20996.2963,
+      "margin_last": 16483.3333,
+      "farmer_share": -0.3687,
+      "wholesaler_share": 1.6345,
+      "retailer_share": -0.2657,
+      "margin_change": -0.2149
+    },
+    {
+      "food": "Chicken",
+      "years": 9,
+      "retail_base": 35221.4815,
+      "d_retail": 2597.5661,
+      "d_wholesale": 1658.8889,
+      "d_producer": 1211.0053,
+      "margin_base": 10345.1852,
+      "margin_last": 11731.746,
+      "farmer_share": 0.4662,
+      "wholesaler_share": 0.1724,
+      "retailer_share": 0.3614,
+      "margin_change": 0.134
+    },
+    {
+      "food": "Cooking oil (bulk)",
+      "years": 8,
+      "retail_base": 15402.9167,
+      "d_retail": 671.1905,
+      "d_wholesale": 552.2024,
+      "d_producer": 374.1071,
+      "margin_base": 2459.1667,
+      "margin_last": 2756.25,
+      "farmer_share": 0.5574,
+      "wholesaler_share": 0.2653,
+      "retailer_share": 0.1773,
+      "margin_change": 0.1208
+    },
+    {
+      "food": "Eggs",
+      "years": 9,
+      "retail_base": 27080.7407,
+      "d_retail": 1166.8783,
+      "d_wholesale": 1107.2487,
+      "d_producer": 1331.6931,
+      "margin_base": 3459.2593,
+      "margin_last": 3294.4444,
+      "farmer_share": 1.1412,
+      "wholesaler_share": -0.1923,
+      "retailer_share": 0.0511,
+      "margin_change": -0.0476
+    },
+    {
+      "food": "Garlic",
+      "years": 8,
+      "retail_base": 38029.1667,
+      "d_retail": -72.0238,
+      "d_wholesale": -472.6786,
+      "d_producer": 628.8095,
+      "margin_base": 20644.5833,
+      "margin_last": 19943.75,
+      "farmer_share": -8.7306,
+      "wholesaler_share": 15.2934,
+      "retailer_share": -5.5628,
+      "margin_change": -0.0339
+    },
+    {
+      "food": "Red chili",
+      "years": 9,
+      "retail_base": 46008.8889,
+      "d_retail": -627.9365,
+      "d_wholesale": -3267.1958,
+      "d_producer": -1186.455,
+      "margin_base": 17141.4815,
+      "margin_last": 17700.0,
+      "farmer_share": 1.8895,
+      "wholesaler_share": 3.3136,
+      "retailer_share": -4.2031,
+      "margin_change": 0.0326
+    },
+    {
+      "food": "Rice (medium)",
+      "years": 9,
+      "retail_base": 13234.8148,
+      "d_retail": 105.6614,
+      "d_wholesale": 68.2011,
+      "d_producer": 46.8783,
+      "margin_base": 2556.2963,
+      "margin_last": 2615.0794,
+      "farmer_share": 0.4437,
+      "wholesaler_share": 0.2018,
+      "retailer_share": 0.3545,
+      "margin_change": 0.023
+    },
+    {
+      "food": "Shallots",
+      "years": 9,
+      "retail_base": 38793.7037,
+      "d_retail": 2388.836,
+      "d_wholesale": 880.1058,
+      "d_producer": 1494.2328,
+      "margin_base": 13602.2222,
+      "margin_last": 14496.8254,
+      "farmer_share": 0.6255,
+      "wholesaler_share": -0.2571,
+      "retailer_share": 0.6316,
+      "margin_change": 0.0658
+    },
+    {
+      "food": "Sugar",
+      "years": 8,
+      "retail_base": 15840.0,
+      "d_retail": 185.8929,
+      "d_wholesale": 143.869,
+      "d_producer": 428.9881,
+      "margin_base": 2559.1667,
+      "margin_last": 2316.0714,
+      "farmer_share": 2.3077,
+      "wholesaler_share": -1.5338,
+      "retailer_share": 0.2261,
+      "margin_change": -0.095
+    }
+  ],
+  "mudik_ban": [
+    {
+      "food": "Beef",
+      "ban_years": 0.0509,
+      "normal_years": 0.0356
+    },
+    {
+      "food": "Bird's eye chili",
+      "ban_years": -0.2962,
+      "normal_years": 0.0478
+    },
+    {
+      "food": "Chicken",
+      "ban_years": 0.1222,
+      "normal_years": 0.062
+    },
+    {
+      "food": "Cooking oil (bulk)",
+      "ban_years": 0.0083,
+      "normal_years": 0.0427
+    },
+    {
+      "food": "Eggs",
+      "ban_years": -0.018,
+      "normal_years": 0.061
+    },
+    {
+      "food": "Garlic",
+      "ban_years": -0.1077,
+      "normal_years": 0.0138
+    },
+    {
+      "food": "Red chili",
+      "ban_years": -0.1428,
+      "normal_years": 0.057
+    },
+    {
+      "food": "Rice (medium)",
+      "ban_years": 0.0117,
+      "normal_years": 0.0062
+    },
+    {
+      "food": "Shallots",
+      "ban_years": 0.1575,
+      "normal_years": 0.0325
+    },
+    {
+      "food": "Sugar",
+      "ban_years": -0.0326,
+      "normal_years": 0.0263
+    }
+  ],
+  "stock_up": [
+    {
+      "food": "Rice (medium)",
+      "best_day": -2,
+      "saving_vs_last_week": 0.0025,
+      "saving_d30_vs_last_week": 0.0014,
+      "lebaran_effect": false
+    },
+    {
+      "food": "Sugar",
+      "best_day": -60,
+      "saving_vs_last_week": 0.013,
+      "saving_d30_vs_last_week": 0.0032,
+      "lebaran_effect": false
+    },
+    {
+      "food": "Cooking oil (bulk)",
+      "best_day": -60,
+      "saving_vs_last_week": 0.0201,
+      "saving_d30_vs_last_week": 0.0122,
+      "lebaran_effect": false
+    },
+    {
+      "food": "Garlic",
+      "best_day": -60,
+      "saving_vs_last_week": 0.0343,
+      "saving_d30_vs_last_week": 0.0097,
+      "lebaran_effect": false
+    },
+    {
+      "food": "Shallots",
+      "best_day": -10,
+      "saving_vs_last_week": 0.0514,
+      "saving_d30_vs_last_week": 0.0261,
+      "lebaran_effect": false
+    },
+    {
+      "food": "Eggs",
+      "best_day": -45,
+      "saving_vs_last_week": 0.0552,
+      "saving_d30_vs_last_week": 0.0159,
+      "lebaran_effect": true
+    },
+    {
+      "food": "Chicken",
+      "best_day": -49,
+      "saving_vs_last_week": 0.0754,
+      "saving_d30_vs_last_week": 0.025,
+      "lebaran_effect": true
+    },
+    {
+      "food": "Beef",
+      "best_day": -58,
+      "saving_vs_last_week": 0.0386,
+      "saving_d30_vs_last_week": 0.0208,
+      "lebaran_effect": true
+    }
+  ],
+  "provinces_rising": {
+    "Beef": {
+      "provinces": 34,
+      "of": 34,
+      "top": [
+        "Kepulauan Bangka Belitung",
+        "Jambi",
+        "Lampung"
+      ]
+    },
+    "Chicken": {
+      "provinces": 33,
+      "of": 34,
+      "top": [
+        "Sulawesi Selatan",
+        "Jawa Tengah",
+        "Jawa Timur"
+      ]
+    },
+    "Eggs": {
+      "provinces": 30,
+      "of": 34,
+      "top": [
+        "Gorontalo",
+        "Kalimantan Barat",
+        "Sulawesi Utara"
+      ]
+    }
+  }
+}
